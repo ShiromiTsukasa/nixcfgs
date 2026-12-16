@@ -15,7 +15,7 @@
           normal = "block";
           select = "underline";
         };
-        indent-guides.render= true;
+        indent-guides.render = true;
         lsp.display-messages = true;
         inline-diagnostics.cursor-line = "warning";
       };
@@ -25,7 +25,7 @@
       nixfmt
       rust-analyzer
       clang-tools
-      kotlin-language-server
+      # kotlin-language-server
       marksman
     ];
 

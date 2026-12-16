@@ -3,10 +3,12 @@ let
   # desktop = "plasma";
   # desktop = "e16";
   desktop = "xfce";
-in {
+in
+{
   imports = [
     ./hardware-configuration.nix
     ../../modules/base.nix
+    ../../modules/efi.nix
     ../../modules/audio.nix
     ../../modules/programs/dev.nix
     ../../modules/programs/fish.nix
