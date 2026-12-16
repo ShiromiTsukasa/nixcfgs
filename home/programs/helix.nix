@@ -24,7 +24,7 @@
       nil
       nixfmt
       rust-analyzer
-      clang-tools
+      # clang-tools
       # kotlin-language-server
       marksman
     ];
