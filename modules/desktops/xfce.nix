@@ -9,6 +9,7 @@
   environment.systemPackages = with pkgs; [
     chicago95
     xfce4-whiskermenu-plugin
+    xsel
   ];
 
   fonts.packages = [ pkgs.chicago95 ];

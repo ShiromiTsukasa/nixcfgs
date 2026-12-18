@@ -21,6 +21,7 @@ in
     jq
     lsd
     duf
+    ncdu
   ];
 
   xdg.mimeApps = {
